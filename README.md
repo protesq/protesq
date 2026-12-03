@@ -1,77 +1,65 @@
-<!-- Animasyonlu dalga başlık -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi%20👋%20I'm%20Arif&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="header" />
-</p>
+```diff
+╔══════════════════════════════════════════════════════════════════════╗
+║   ARIF-SIEM v2026.12   ::   Security Event Console   ::   STATUS: LIVE ║
+╚══════════════════════════════════════════════════════════════════════╝
+```
 
-<!-- Daktilo efektiyle yazılan satırlar -->
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00FF9C&center=true&vCenter=true&width=600&lines=🛡️+SOC+Analyst+%40+Kilit+Group;🔍+Detect.+Analyze.+Respond.;🐍+Python+Developer;🤖+Automating+security+workflows" alt="Typing SVG" />
-  </a>
-</p>
-
-<p align="center">
-  I work in the <b>Security Operations Center (SOC)</b> team of the IT Department at <b>Kilit Group</b>,
-  monitoring, detecting and responding to security threats.<br/>
-  On the side, I build tools and automations with <b>Python</b>.
-</p>
+```diff
++ [2026-12-03 09:00:01] [INFO ]  session.start        user=arif   role="SOC Analyst"
++ [2026-12-03 09:00:02] [INFO ]  org.lookup           company="Kilit Group"  dept="IT / SOC"
++ [2026-12-03 09:00:03] [INFO ]  skill.load           primary="Python"  secondary="C++, C#"
+! [2026-12-03 09:00:04] [WARN ]  coffee.level         value=LOW  action="refill_required"
+- [2026-12-03 09:00:05] [ALERT]  threat.detected      src=unknown  status="investigating..."
++ [2026-12-03 09:00:09] [INFO ]  incident.resolved    analyst=arif  mttr="4s"  ✔
+```
 
 ---
 
-<h3 align="center">🎓 Education</h3>
-<p align="center">
-  🎓 <b>M.Sc. in Management Information Systems</b> – Gazi University<br/>
-  🎓 <b>B.Sc. in Management Information Systems</b> – Aksaray University<br/>
-  🎓 <b>B.A. in Economics</b> – Akdeniz University
-</p>
+### 🧾 `index=profile sourcetype=analyst | table field value`
+
+| field          | value                                                            |
+|----------------|------------------------------------------------------------------|
+| `analyst`      | Arif                                                             |
+| `role`         | SOC Analyst                                                      |
+| `organization` | Kilit Group · IT Department · Security Operations Center         |
+| `mission`      | Monitor 👁️ · Detect 🔍 · Analyze 🧠 · Respond ⚡                 |
+| `side_quest`   | Automating security workflows with Python 🐍                     |
+| `status`       | ![online](https://img.shields.io/badge/status-on_duty-00c853?style=flat-square) |
 
 ---
 
-<h3 align="center">⚡ About Me</h3>
-<p align="center">
-  🔐 Focused on <b>cybersecurity, threat detection and incident response</b><br/>
-  🤖 Automating security workflows with <b>Python</b><br/>
-  🌱 Always learning: <b>Python, C++, C#</b> and new security tools
-</p>
+### 🎓 `index=education | sort -year`
+
+| severity | degree                                        | institution          | status |
+|:--------:|-----------------------------------------------|----------------------|:------:|
+| 🔴 HIGH  | M.Sc. Management Information Systems          | Gazi University      | ✅ CLOSED |
+| 🟠 MED   | B.Sc. Management Information Systems          | Aksaray University   | ✅ CLOSED |
+| 🟡 LOW   | B.A. Economics                                | Akdeniz University   | ✅ CLOSED |
 
 ---
 
-<h3 align="center">🛠️ Languages and Tools</h3>
-<p align="center">
-  <a href="https://www.python.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/>
-  </a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/>
-  </a>
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
-  </a>
-</p>
+### 🛠️ `index=toolkit | stats count by category`
 
-<!-- Kullandığın SOC araçlarını (SIEM, EDR vb.) rozet olarak eklemek istersen örnek:
-<p align="center">
-  <img src="https://img.shields.io/badge/SIEM-Splunk-000000?style=flat-square" />
-  <img src="https://img.shields.io/badge/EDR-CrowdStrike-E01F3D?style=flat-square" />
-</p>
+| category      | assets |
+|---------------|--------|
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) |
+| **Platform**  | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
+| **Security**  | ![SIEM](https://img.shields.io/badge/SIEM-monitoring-red?style=flat-square) ![Incident Response](https://img.shields.io/badge/Incident-Response-orange?style=flat-square) ![Threat Hunting](https://img.shields.io/badge/Threat-Hunting-purple?style=flat-square) |
+
+<!-- Kullandığın gerçek SIEM/EDR ürünlerini buraya rozet olarak ekleyebilirsin, örn:
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
 -->
 
 ---
 
-<h3 align="center">📫 Connect with me</h3>
-<p align="center">
-  <a href="https://instagram.com/developedbyarif" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-</p>
+### 📡 `index=contact | where channel="active"`
 
-<!-- Animasyonlu dalga alt bilgi -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="footer" />
-</p>
+```diff
++ [CONNECT] instagram  ->  @developedbyarif
+```
+
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/developedbyarif)
+
+```diff
+! [EOF] No further events. Stay patched, stay safe. 🛡️
+```
