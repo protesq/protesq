@@ -1,65 +1,32 @@
-```diff
-╔══════════════════════════════════════════════════════════════════════╗
-║   ARIF-SIEM v2026.12   ::   Security Event Console   ::   STATUS: LIVE ║
-╚══════════════════════════════════════════════════════════════════════╝
-```
-
-```diff
-+ [2026-12-03 09:00:01] [INFO ]  session.start        user=arif   role="SOC Analyst"
-+ [2026-12-03 09:00:02] [INFO ]  org.lookup           company="Kilit Group"  dept="IT / SOC"
-+ [2026-12-03 09:00:03] [INFO ]  skill.load           primary="Python"  secondary="C++, C#"
-! [2026-12-03 09:00:04] [WARN ]  coffee.level         value=LOW  action="refill_required"
-- [2026-12-03 09:00:05] [ALERT]  threat.detected      src=unknown  status="investigating..."
-+ [2026-12-03 09:00:09] [INFO ]  incident.resolved    analyst=arif  mttr="4s"  ✔
-```
-
----
-
-### 🧾 `index=profile sourcetype=analyst | table field value`
-
-| field          | value                                                            |
-|----------------|------------------------------------------------------------------|
-| `analyst`      | Arif                                                             |
-| `role`         | SOC Analyst                                                      |
-| `organization` | Kilit Group · IT Department · Security Operations Center         |
-| `mission`      | Monitor 👁️ · Detect 🔍 · Analyze 🧠 · Respond ⚡                 |
-| `side_quest`   | Automating security workflows with Python 🐍                     |
-| `status`       | ![online](https://img.shields.io/badge/status-on_duty-00c853?style=flat-square) |
-
----
-
-### 🎓 `index=education | sort -year`
-
-| severity | degree                                        | institution          | status |
-|:--------:|-----------------------------------------------|----------------------|:------:|
-| 🔴 HIGH  | M.Sc. Management Information Systems          | Gazi University      | ✅ CLOSED |
-| 🟠 MED   | B.Sc. Management Information Systems          | Aksaray University   | ✅ CLOSED |
-| 🟡 LOW   | B.A. Economics                                | Akdeniz University   | ✅ CLOSED |
-
----
-
-### 🛠️ `index=toolkit | stats count by category`
-
-| category      | assets |
-|---------------|--------|
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) |
-| **Platform**  | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
-| **Security**  | ![SIEM](https://img.shields.io/badge/SIEM-monitoring-red?style=flat-square) ![Incident Response](https://img.shields.io/badge/Incident-Response-orange?style=flat-square) ![Threat Hunting](https://img.shields.io/badge/Threat-Hunting-purple?style=flat-square) |
-
-<!-- Kullandığın gerçek SIEM/EDR ürünlerini buraya rozet olarak ekleyebilirsin, örn:
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
--->
-
----
-
-### 📡 `index=contact | where channel="active"`
-
-```diff
-+ [CONNECT] instagram  ->  @developedbyarif
-```
-
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/developedbyarif)
-
-```diff
-! [EOF] No further events. Stay patched, stay safe. 🛡️
-```
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="430" viewBox="0 0 860 430">
+<style>
+.mono{font-family:'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace;font-size:14px;white-space:pre}
+.title{font-family:'Fira Code',Consolas,monospace;font-size:14px;font-weight:700}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+.live{animation:pulse 1.4s ease-in-out infinite}
+@keyframes blink{0%,100%{opacity:.10}50%{opacity:.35}}
+.blink{animation:blink .7s ease-in-out infinite}
+@keyframes cur{0%,49%{opacity:1}50%,100%{opacity:0}}
+.cur{animation:cur 1s step-end infinite}
+@keyframes bar{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.45)}}
+.bar{transform-box:fill-box;transform-origin:bottom;animation:bar 1.2s ease-in-out infinite}
+@keyframes scan{0%{transform:translateY(0)}100%{transform:translateY(370px)}}
+.scan{animation:scan 4s linear infinite}
+@keyframes l0{0%,4.44%{opacity:0;transform:translateX(-12px)}6.44%,90%{opacity:1;transform:translateX(0)}94%,100%{opacity:0;transform:translateX(0)}}.l0{opacity:0;animation:l0 18.0s linear infinite}@keyframes l1{0%,11.94%{opacity:0;transform:translateX(-12px)}13.94%,90%{opacity:1;transform:translateX(0)}94%,100%{opacity:0;transform:translateX(0)}}.l1{opacity:0;animation:l1 18.0s linear infinite}@keyframes l2{0%,19.44%{opacity:0;transform:translateX(-12px)}21.44%,90%{opacity:1;transform:translateX(0)}94%,100%{opacity:0;transform:translateX(0)}}.l2{opacity:0;animation:l2 18.0s linear infinite}@keyframes l3{0%,26.94%{opacity:0;transform:translateX(-12px)}28.94%,90%{opacity:1;transform:translateX(0)}94%,100%{opacity:0;transform:translateX(0)}}.l3{opacity:0;animation:l3 18.0s linear infinite}@keyframes l4{0%,34.44%{opacity:0;transform:translateX(-12px)}36.44%,90%{opacity:1;transform:translateX(0)}94%,100%{opacity:0;transform:translateX(0)}}.l4{opacity:0;animation:l4 18.0s linear infinite}@keyframes l5{0%,41.94%{opacity:0;transform:translateX(-12px)}43.94%,90%{opacity:1;transform:translateX(0)}94%,100%{opacity:0;transform:translateX(0)}}.l5{opacity:0;animation:l5 18.0s linear infinite}@keyframes l6{0%,49.44%{opacity:0;transform:translateX(-12px)}51.44%,90%{opacity:1;transform:translateX(0)}94%,100%{opacity:0;transform:translateX(0)}}.l6{opacity:0;animation:l6 18.0s linear infinite}@keyframes l7{0%,56.94%{opacity:0;transform:translateX(-12px)}58.94%,90%{opacity:1;transform:translateX(0)}94%,100%{opacity:0;transform:translateX(0)}}.l7{opacity:0;animation:l7 18.0s linear infinite}@keyframes l8{0%,64.44%{opacity:0;transform:translateX(-12px)}66.44%,90%{opacity:1;transform:translateX(0)}94%,100%{opacity:0;transform:translateX(0)}}.l8{opacity:0;animation:l8 18.0s linear infinite}
+</style>
+<rect width="860" height="430" rx="12" fill="#0b1117"/>
+<rect x="1" y="1" width="858" height="428" rx="11" fill="none" stroke="#1f2d38" stroke-width="2"/>
+<rect width="860" height="44" rx="12" fill="#121b23"/><rect y="30" width="860" height="14" fill="#121b23"/>
+<circle cx="24" cy="22" r="6" fill="#ff5f56"/><circle cx="44" cy="22" r="6" fill="#ffbd2e"/><circle cx="64" cy="22" r="6" fill="#27c93f"/>
+<text x="90" y="27" class="title" fill="#cfd8dc">ARIF-SIEM  ::  Security Event Console</text>
+<circle class="live" cx="782" cy="22" r="6" fill="#ff1744"/>
+<text x="794" y="27" class="title" fill="#ff1744">LIVE</text>
+<line x1="0" y1="44" x2="860" y2="44" stroke="#1f2d38"/>
+<text x="34" y="66" class="mono" fill="#455a64">index=soc sourcetype=analyst user=arif | sort _time</text>
+<rect class="scan" x="2" y="46" width="856" height="2" fill="#00e676" opacity=".12"/>
+<g class="l0"><text x="34" y="92" class="mono"><tspan fill="#607d8b">[2026-12-03 09:00:00]</tspan><tspan fill="#00e676" font-weight="700"> [INFO ] </tspan><tspan fill="#cfd8dc">session.start      user=arif  role=&quot;SOC Analyst&quot;</tspan></text></g><g class="l1"><text x="34" y="122" class="mono"><tspan fill="#607d8b">[2026-12-03 09:00:07]</tspan><tspan fill="#00e676" font-weight="700"> [INFO ] </tspan><tspan fill="#cfd8dc">org.lookup         company=&quot;Kilit Group&quot;  dept=&quot;IT / SOC&quot;</tspan></text></g><g class="l2"><text x="34" y="152" class="mono"><tspan fill="#607d8b">[2026-12-03 09:00:14]</tspan><tspan fill="#00e676" font-weight="700"> [INFO ] </tspan><tspan fill="#cfd8dc">skill.load         primary=&quot;Python&quot;  secondary=&quot;C++, C#&quot;</tspan></text></g><g class="l3"><text x="34" y="182" class="mono"><tspan fill="#607d8b">[2026-12-03 09:00:21]</tspan><tspan fill="#00e676" font-weight="700"> [INFO ] </tspan><tspan fill="#cfd8dc">edu.verify         msc=&quot;Gazi Univ - MIS&quot;  status=CLOSED</tspan></text></g><g class="l4"><text x="34" y="212" class="mono"><tspan fill="#607d8b">[2026-12-03 09:00:28]</tspan><tspan fill="#ffca28" font-weight="700"> [WARN ] </tspan><tspan fill="#cfd8dc">coffee.level       value=LOW  action=refill_required</tspan></text></g><g class="l5"><rect class="blink" x="22" y="222" width="816" height="27" rx="4" fill="#ff1744"/><text x="34" y="242" class="mono"><tspan fill="#607d8b">[2026-12-03 09:00:35]</tspan><tspan fill="#ff1744" font-weight="700"> [ALERT] </tspan><tspan fill="#cfd8dc">threat.detected    src=203.0.113.66  rule=&quot;Brute Force&quot;</tspan></text></g><g class="l6"><text x="34" y="272" class="mono"><tspan fill="#607d8b">[2026-12-03 09:00:42]</tspan><tspan fill="#40c4ff" font-weight="700"> [INFO ] </tspan><tspan fill="#cfd8dc">triage.start       analyst=arif  priority=HIGH</tspan></text></g><g class="l7"><text x="34" y="302" class="mono"><tspan fill="#607d8b">[2026-12-03 09:00:49]</tspan><tspan fill="#40c4ff" font-weight="700"> [INFO ] </tspan><tspan fill="#cfd8dc">ip.block           target=203.0.113.66  fw=OK</tspan></text></g><g class="l8"><text x="34" y="332" class="mono"><tspan fill="#607d8b">[2026-12-03 09:00:56]</tspan><tspan fill="#00e676" font-weight="700"> [INFO ] </tspan><tspan fill="#cfd8dc">incident.resolved  mttr=4m12s  status=CLOSED  ✔</tspan></text></g>
+<line x1="0" y1="368" x2="860" y2="368" stroke="#1f2d38"/>
+<text x="34" y="394" class="mono" fill="#607d8b">EPS <tspan fill="#00e676" font-weight="700">1,337</tspan>   ALERTS <tspan fill="#ff1744" font-weight="700">1</tspan>   MTTR <tspan fill="#40c4ff" font-weight="700">4m</tspan>   ANALYST <tspan fill="#ffca28" font-weight="700">ON DUTY</tspan></text>
+<text x="34" y="414" class="mono" fill="#00e676">arif@soc:~$ <tspan class="cur">█</tspan></text>
+<rect class="bar" style="animation-delay:-0.00s" x="620" y="398" width="12" height="14" rx="2" fill="#00bfa5"/><rect class="bar" style="animation-delay:-0.17s" x="638" y="388" width="12" height="24" rx="2" fill="#00bfa5"/><rect class="bar" style="animation-delay:-0.34s" x="656" y="394" width="12" height="18" rx="2" fill="#00bfa5"/><rect class="bar" style="animation-delay:-0.51s" x="674" y="380" width="12" height="32" rx="2" fill="#00bfa5"/><rect class="bar" style="animation-delay:-0.68s" x="692" y="392" width="12" height="20" rx="2" fill="#00bfa5"/><rect class="bar" style="animation-delay:-0.85s" x="710" y="372" width="12" height="40" rx="2" fill="#ff1744"/><rect class="bar" style="animation-delay:-1.02s" x="728" y="386" width="12" height="26" rx="2" fill="#00bfa5"/><rect class="bar" style="animation-delay:-1.19s" x="746" y="396" width="12" height="16" rx="2" fill="#00bfa5"/><rect class="bar" style="animation-delay:-0.16s" x="764" y="390" width="12" height="22" rx="2" fill="#00bfa5"/><rect class="bar" style="animation-delay:-0.33s" x="782" y="400" width="12" height="12" rx="2" fill="#00bfa5"/>
+</svg>
